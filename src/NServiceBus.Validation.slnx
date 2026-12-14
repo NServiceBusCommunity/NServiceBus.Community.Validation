@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../.gitattributes" />
+    <File Path="../global.json" />
+    <File Path="../readme.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="mdsnippets.json" />
+  </Folder>
+  <Project Path="NServiceBus.DataAnnotations.Sample/NServiceBus.Community.DataAnnotations.Sample.csproj" />
+  <Project Path="NServiceBus.DataAnnotations.Tests/NServiceBus.Community.DataAnnotations.Tests.csproj" />
+  <Project Path="NServiceBus.DataAnnotations/NServiceBus.Community.DataAnnotations.csproj" />
+  <Project Path="NServiceBus.FluentValidation.Sample/NServiceBus.Community.FluentValidation.Sample.csproj" />
+  <Project Path="NServiceBus.FluentValidation.Testing/NServiceBus.Community.FluentValidation.Testing.csproj" />
+  <Project Path="NServiceBus.FluentValidation.Tests/NServiceBus.Community.FluentValidation.Tests.csproj" />
+  <Project Path="NServiceBus.FluentValidation/NServiceBus.Community.FluentValidation.csproj" />
+</Solution>

@@ -14,10 +14,10 @@ Both validate incoming and outgoing messages in the NServiceBus pipeline and add
 
 ```bash
 # Build all projects
-dotnet build src/NServiceBus.Validation.sln
+dotnet build src/NServiceBus.Validation.slnx
 
 # Run all tests
-dotnet test src/NServiceBus.Validation.sln
+dotnet test src/NServiceBus.Validation.slnx
 
 # Run tests for a specific project
 dotnet test src/NServiceBus.FluentValidation.Tests/NServiceBus.Community.FluentValidation.Tests.csproj
